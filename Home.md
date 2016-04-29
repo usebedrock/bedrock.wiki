@@ -4,7 +4,7 @@ There are 2 ways to set up a new bedrock project.
 
 ### Cloning
 
-1. Clone git@github.com:mono-company/bedrock.git
+1. Clone `git@github.com:mono-company/bedrock.git`
 2. Remove the remotes so you don't accidentally push to the original Bedrock repo: `git remote remove origin`
 
 ### Direct download
