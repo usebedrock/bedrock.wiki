@@ -6,7 +6,7 @@ A Bedrock project primarily consists of two directories: `core` and `content`. C
 ## Serving templates
 In the past, we went for a rather simplistic solution where all Jade templates were compiled on any template changes. However, this solution did not scale very well: projects with many templates files would take several seconds to compile, resulting in a rather long wait until the browser reloaded automatically. Having to wait several seconds before seeing your results in the browser is obviously very undesirable, and we had to look for a different solution.
 
-Bedrock currently runs _two_ servers — the first one is an Express server that is responsible for serving all static files, as well as compile the Jade template that is currently being requested. This allows us to compile and serve the template we're currently interested in, rather than compiling the whole thing. The other server is a BrowserSync server, and is the server that we actually use to preview the project in the browser. This server proxies all requests to the Express server.
+Bedrock currently runs _two_ servers — the first one is an Express server that is responsible for serving all static files, as well as compile the Jade template that is currently being requested. This allows us to compile and serve the template we're currently interested in, rather than compiling the whole thing. The other server is a BrowserSync server, and is the server that we actually use to preview the project in the browser. This server proxies all requests to the Express server while adding live-reloading functionality, creating a very short feedback loop.
 
 ### Icons
 Bedrock allows the user to use icons in two different ways (that can be used alongside each other if needed). 
