@@ -7,7 +7,7 @@ Tests can be run using the `gulp lint` command.
 
 
 ## How to write a test
-Tests are written in plain JS and are located in the `content/linter` folder. These JS files should export a single function that takes one parameter (`$` — the Cheerio object). The test function should return an array containing any error messages. If there are no error messages, it should return an empty array instead.
+Tests are written in plain JS and are located in the `content/linter` folder. The tests are picked up recursively, so you're free to use whatever folder/file structure in `content/linter` as you see fit. These JS files should export a single function that takes one parameter (`$` — the Cheerio object). The test function should return an array containing any error messages. If there are no error messages, it should return an empty array instead.
 
 Let's take a look at a basic test:
 
