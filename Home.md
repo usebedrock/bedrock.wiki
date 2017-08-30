@@ -1,3 +1,10 @@
+## Jade to Pug syntax migration examples
+
+### Add a classname when a condition is met (e.g. `variableExample` is true)
+
+* Old: `.c-story(class= #{ variableExample ? '' : 'classname')`
+* New: `.c-story(class=variableExample?'':'classname')`
+
 ## Setting up a new bedrock project
 
 1. Download https://github.com/mono-company/bedrock/archive/master.zip
