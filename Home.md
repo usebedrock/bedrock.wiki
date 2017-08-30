@@ -4,8 +4,8 @@
 
 We are testing if `variableExample` is true and then adding `classname`.
 
-* Old: `.c-story(class= #{ variableExample ? '' : 'classname'})`
-* New: `.c-story(class=variableExample?'':'classname')`
+* Old: `.c-story(class= #{ variableExample ? 'classname' : ''})`
+* New: `.c-story(class = variableExample ? 'classname' : '' disabled)`
 
 ## Setting up a new bedrock project
 
