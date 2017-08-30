@@ -1,6 +1,8 @@
 ## Jade to Pug syntax migration examples
 
-### Add a classname when a condition is met (e.g. `variableExample` is true)
+### Add a classname when a condition is met
+
+We are testing if `variableExample` is true and then adding `classname`.
 
 * Old: `.c-story(class= #{ variableExample ? '' : 'classname')`
 * New: `.c-story(class=variableExample?'':'classname')`
