@@ -1,1 +1,1 @@
-For documentation, please refer to https://bedrock.mono.company/documentation/ .
+For documentation, please refer to https://bedrockapp.org/documentation/ .
